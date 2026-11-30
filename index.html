@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamHome Real Estate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to main content</a>
+
+  <header>
+    <div class="wrap topbar">
+      <div class="logo">DreamHome</div>
+      <nav aria-label="Primary">
+        <a href="#properties">Properties</a>
+        <a href="#agents">Agents</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner">
+      <div class="wrap">
+        <h1>Find Your Home</h1>
+        <p>Browse houses, flats, and plots for sale or rent.</p>
+        <a href="#properties" class="btn">See Properties</a>
+      </div>
+    </section>
+
+    <section id="properties" class="sec">
+      <div class="wrap">
+        <h2>Latest Properties</h2>
+        <div class="prop-layout">
+          <aside class="filter-box" aria-label="Property Filters">
+            <h3>Filters</h3>
+            <label for="loc">Location</label>
+            <input type="text" id="loc" placeholder="City or area">
+
+            <label for="ptype">Type</label>
+            <select id="ptype">
+              <option>All</option>
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Plot</option>
+            </select>
+
+            <label for="beds">Bedrooms</label>
+            <select id="beds">
+              <option>Any</option>
+              <option>1 BHK</option>
+              <option>2 BHK</option>
+              <option>3+ BHK</option>
+            </select>
+
+            <p>Status</p>
+            <label><input type="checkbox"> For Sale</label>
+            <label><input type="checkbox"> For Rent</label>
+          </aside>
+
+          <div class="grid3">
+            <article class="box">
+              <img src="greenvalley_house.webp" alt="House with front yard">
+              <h3>Green Valley House</h3>
+              <p>3 Beds · 2 Baths · 1,850 sq ft</p>
+              <p class="cost">$240,000</p>
+              <p>For Sale</p>
+              <a href="#contact" class="btn">Ask Details</a>
+            </article>
+
+            <article class="box">
+              <img src="park_view.avif" alt="Modern apartment room">
+              <h3>Park View Flat</h3>
+              <p>2 Beds · 2 Baths · 1,200 sq ft</p>
+              <p class="cost">$1,450 / mo</p>
+              <p>For Rent</p>
+              <a href="#contact" class="btn">Ask Details</a>
+            </article>
+
+            <article class="box">
+              <img src="lake_side.jpg" alt="Small home exterior">
+              <h3>Lake Side Home</h3>
+              <p>4 Beds · 3 Baths · 2,400 sq ft</p>
+              <p class="cost">$310,000</p>
+              <p>For Sale</p>
+              <a href="#contact" class="btn">Ask Details</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="sec alt">
+      <div class="wrap">
+        <h2>Image Gallery</h2>
+        <div class="grid4">
+          <article class="box">
+            <img src="living_room.jpg" alt="Living room area">
+            <p>Living Room</p>
+          </article>
+          <article class="box">
+            <img src="kitchen.jpg" alt="Kitchen counter and cabinets">
+            <p>Kitchen</p>
+          </article>
+          <article class="box">
+            <img src="bedroom.jpg" alt="Bedroom with window">
+            <p>Bedroom</p>
+          </article>
+          <article class="box">
+            <img src="balcony.jpg" alt="Outdoor patio view">
+            <p>Balcony &amp; Yard</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="sec">
+      <div class="wrap">
+        <h2>Featured Agents</h2>
+        <div class="grid3">
+          <article class="box">
+            <img src="jhon.jpg" alt="Photo of John Carter" class="avatar">
+            <h3>John Carter</h3>
+            <p>Senior Agent</p>
+            <p>Helps with family homes and sales.</p>
+          </article>
+
+          <article class="box">
+            <img src="emily.jpg" alt="Photo of Emily Stone" class="avatar">
+            <h3>Emily Stone</h3>
+            <p>Apartment Specialist</p>
+            <p>Handles city flats and rentals.</p>
+          </article>
+
+          <article class="box">
+            <img src="michael.jpg" alt="Photo of Michael Lee" class="avatar">
+            <h3>Michael Lee</h3>
+            <p>Property Advisor</p>
+            <p>Guides first-time buyers and plots.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="sec alt">
+      <div class="wrap">
+        <h2>Property Inquiry</h2>
+        <form class="my-form">
+          <label for="cname">Name</label>
+          <input type="text" id="cname" placeholder="Your name" required>
+
+          <label for="cemail">Email</label>
+          <input type="email" id="cemail" placeholder="Your email" required>
+
+          <label for="cprop">Property Name</label>
+          <input type="text" id="cprop" placeholder="e.g., Green Valley House" required>
+
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" rows="4" placeholder="Ask about price or visit time" required></textarea>
+
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <p>DreamHome Real Estate | info@dreamhome.example</p>
+      <div class="links">
+        <a href="#properties">Properties</a>
+        <a href="#agents">Agents</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="icons">
+        <a href="https://github.com/sainiaish90" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.23c-3.34.73-4.04-1.41-4.04-1.41-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 DreamHome Real Estate</p>
+  </footer>
+</body>
+</html>
